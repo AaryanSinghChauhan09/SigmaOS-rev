@@ -1,17 +1,17 @@
 [component]
 name = "rev"
 tier = 2
-stability = "scaffold"
+stability = "stable"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS rev component"
+description = "util-linux rev — reverse lines characterwise"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["rev"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
+status = "Implemented"
+test_evidence = "cargo test; differential vs util-linux rev 2.39.3"
 next_milestone = "Hardware and runtime integration"

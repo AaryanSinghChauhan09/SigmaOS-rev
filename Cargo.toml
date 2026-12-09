@@ -1,22 +1,27 @@
 [package]
-name = "rev"
+name = "sigmaos-rev"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: rev"
-repository = "https://github.com/AaryanSinghChauhan09/rev"
+description = "SigmaOS rev — line reversal filter (util-linux rev-inspired)"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-rev"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "rev_lib"
+name = "sigmaos_rev"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
+[[bin]]
+name = "rev"
+path = "src/main.rs"
+
 [dependencies]
+unicode-width = "0.2"
 thiserror = "1.0"
 log = "0.4"
 
