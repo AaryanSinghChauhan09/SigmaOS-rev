@@ -19,3 +19,7 @@ cargo fmt --check
 - NO DEMO & NO STUB — real working code only.
 - Fidelity target: byte-identical observable behaviour vs util-linux
   `rev(1)` where applicable.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-rev-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
