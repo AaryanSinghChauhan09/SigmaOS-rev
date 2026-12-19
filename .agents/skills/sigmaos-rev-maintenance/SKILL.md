@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rev-maintenance
-description: Maintain SigmaOS-rev (system): util-linux rev — reverse lines characterwise
+description: "Maintain SigmaOS-rev (system): util-linux rev — reverse lines characterwise"
 ---
 
 # SigmaOS-rev Maintenance & Parity Skill
