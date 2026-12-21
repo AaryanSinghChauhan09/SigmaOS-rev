@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-rev
 - **Description:** util-linux rev — reverse lines characterwise
-- **Implementation:** Rust crate — 2 source file(s), ~219 LOC
+- **Implementation:** Rust — 3 source file(s), ~295 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
