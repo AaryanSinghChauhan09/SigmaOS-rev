@@ -1,5 +1,5 @@
 [component]
-name = "rev"
+name = "SigmaOS-rev"
 tier = 2
 stability = "stable"
 language = "rust"
