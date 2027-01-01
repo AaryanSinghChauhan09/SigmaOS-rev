@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Reverse lines characterwise (util-linux rev)
- Reverse lines characterwise (util-linux rev)
+ SigmaOS component: Reverse lines characterwise (util-linux rev)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
