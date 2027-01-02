@@ -1,6 +1,7 @@
 ## SigmaOS-rev
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-rev — Development Plan
 - [rev_Wiki](rev_Wiki.md) — SigmaOS-rev Component Wiki
 
 ## Fleet
