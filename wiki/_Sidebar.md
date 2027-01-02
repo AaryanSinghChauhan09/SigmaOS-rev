@@ -1,6 +1,6 @@
 ## SigmaOS-rev
 
-- [Home](Home.md) — rev
+- [Home](Home.md)
 - [rev_Wiki](rev_Wiki.md) — SigmaOS-rev Component Wiki
 
 ## Fleet
